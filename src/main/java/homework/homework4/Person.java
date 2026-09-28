@@ -11,6 +11,7 @@ public class Person {
         System.out.println(personInfo("Sherlock ", "Holmes ", "London ", "37742123513"));
 
         System.out.println(personInfo("Lionel ", "Messi ", "Miami ", "13035556123 ", 33125));
+
     }
 
     public static String personInfo(String name, String surname, String city, String phoneNumber) {

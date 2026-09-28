@@ -7,3 +7,41 @@ sout - System.out.println()
 Деление a / b
 Плюс a + b
 Минус a - b
+
+Сигнатура метода:
+модификатор доступа, static/non, возвращаемый тип, имя метода(параметры)
+
+Примеры:
+public static void printMessage(String message);
+private int calculateNumbers(int a, int b);
+
+Классы, объекты, конструктор:
+
+Class - модель (не конкретный человек!)
+Human.eat();
+Human.sleep();
+
+Объект - конкретный человек, например human.setName("Vasya")
+Class name (например Human, ТИП ДАННЫХ) object name (например person1) = new Class name();
+
+public int x = 10;
+public Integer y = 10;
+public String z = "Hello";
+public Human person1 = ...;
+
+new Class name (); - вызов конструктора.
+
+Class Human {
+
+int age;
+String name;
+
+public Human(int ageInput, String name) { <------------- КОНСТРУКТОР, для создания объекта класса, в нашем случае - ЧЕЛОВЕК
+this.age = ageInput;
+this.name = name;
+}
+
+== - сравнение
+!= - НЕ равно
+&& - и
+|| - или

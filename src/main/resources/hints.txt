@@ -45,3 +45,6 @@ this.name = name;
 != - НЕ равно
 && - и
 || - или
+
+Массивы:
+String[] strings = new String[arrayLength]; - пустая коробка на arrayLength ячеек

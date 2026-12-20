@@ -48,3 +48,5 @@ this.name = name;
 
 Массивы:
 String[] strings = new String[arrayLength]; - пустая коробка на arrayLength ячеек
+
+int random = (int) (Math.random() * 10); - в int
